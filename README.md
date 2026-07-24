@@ -1,39 +1,39 @@
-# Todo.ai
+# AI-Powered Todo App
 
-## Project Summary
+An AI-driven CLI task manager built with Node.js, Groq API (Llama 3.3 70B), and MongoDB.
 
-Todo.ai is an AI-powered Todo application built in the ReAct style. It leverages artificial intelligence to help users manage tasks efficiently, providing smart suggestions and an interactive experience. The app demonstrates modern approaches to task management using AI, making it a great learning resource for developers interested in integrating AI with productivity tools.
+## Setup
 
-## Setup Instructions
-
-1. **Clone the repository**
-   ```powershell
-   git clone <your-repo-url>
-   cd ai-powered-todo
-   ```
-
-2. **Install dependencies**
-   ```powershell
+1. **Install dependencies:**
+   ```bash
    npm install
    ```
 
-3. **Start the server**
-   ```powershell
+2. **Environment Variables:**
+   Copy `.env.example` to `.env` and fill in your credentials:
+   ```bash
+   GROQ_API_KEY=your_groq_api_key
+   DB_URL=your_mongodb_uri
+   ```
+
+3. **Start the application:**
+   ```bash
    node server.js
    ```
 
-4. **Access the app**
-   Open your browser and go to `http://localhost:3000` (or the port specified in your server configuration).
+## Example Prompts
 
-## Folder Structure
-- `model/` : Contains Mongoose schemas for todos and users.
-- `server.js` : Main server file.
-- `package.json` : Project dependencies and scripts.
+Interact using natural language commands:
+- `"Create a todo for user user123 to buy groceries"`
+- `"Get all todos for user user123"`
+- `"Mark todo <TODO_ID> as completed"`
+- `"Delete todo <TODO_ID>"`
+- `"exit(press enter on a empty input for exit)"`
 
-## Features
-- AI-powered task suggestions
-- ReAct style interactive UI
-- User and Todo management
+## Project Structure
+- `agent/` : AI prompt configuration & ReAct agent loop
+- `controllers/` : CRUD tool implementations & user lookup logic
+- `model/` : Mongoose User & Todo database schemas
+- `server.js` : application entrypoint & MongoDB connection
 
----
-Feel free to contribute or customize the app for your own needs!
+bye
