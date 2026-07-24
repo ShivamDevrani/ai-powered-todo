@@ -28,4 +28,12 @@ Interact using natural language commands:
 - `"Get all todos for user user123"`
 - `"Mark todo <TODO_ID> as completed"`
 - `"Delete todo <TODO_ID>"`
-- `"exit"`
+- `"exit(press enter on a empty input for exit)"`
+
+## Project Structure
+- `agent/` : AI prompt configuration & ReAct agent loop
+- `controllers/` : CRUD tool implementations & user lookup logic
+- `model/` : Mongoose User & Todo database schemas
+- `server.js` : application entrypoint & MongoDB connection
+
+bye
